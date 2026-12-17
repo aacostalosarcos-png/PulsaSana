@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">PulsoCasa</string>
+    <string name="nav_home">Hoy</string>
+    <string name="nav_explore">Ejercicios</string>
+    <string name="nav_profile">Perfil</string>
+
+    <string name="greeting_morning">Buenos días</string>
+    <string name="greeting_afternoon">Buenas tardes</string>
+    <string name="greeting_evening">Buenas noches</string>
+    <string name="home_subtitle">Tu plan sugerido para entrenar hoy en casa</string>
+    <string name="hero_badge_today">SUGERENCIA DE HOY</string>
+    <string name="action_start_routine">Comenzar rutina</string>
+    <string name="action_shuffle_routine">Sugerir otra</string>
+    <string name="section_customize_title">Personaliza tu sugerencia</string>
+    <string name="label_goal">Objetivo</string>
+    <string name="label_duration">Duración</string>
+    <string name="label_level">Nivel</string>
+    <string name="section_suggested_exercises">Ejercicios incluidos</string>
+    <string name="section_quick_collections">Rutinas rápidas por enfoque</string>
+
+    <string name="explore_title">Ejercicios en casa</string>
+    <string name="explore_search_hint">Buscar ejercicio o músculo…</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_favorites">Favoritos</string>
+    <string name="empty_search_title">No encontramos ese ejercicio</string>
+    <string name="empty_search_subtitle">Prueba con otra zona muscular o limpia el filtro para ver todas las opciones sin equipo.</string>
+    <string name="action_clear_filters">Ver todos</string>
+
+    <string name="detail_steps_title">Cómo hacerlo paso a paso</string>
+    <string name="detail_tip_title">Consejo de técnica</string>
+    <string name="detail_mod_title">Alternativa más suave</string>
+    <string name="detail_muscles_title">Zonas trabajadas</string>
+    <string name="action_practice_single">Practicar este ejercicio</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_favorite_add">Guardar en favoritos</string>
+    <string name="cd_favorite_remove">Quitar de favoritos</string>
+    <string name="cd_shuffle">Generar nueva sugerencia</string>
+    <string name="cd_hero_illustration">Ilustración de entrenamiento en casa</string>
+
+    <string name="workout_phase_work">¡EN ACCIÓN!</string>
+    <string name="workout_phase_rest">DESCANSO ACTIVO</string>
+    <string name="workout_phase_get_ready">PREPÁRATE</string>
+    <string name="workout_next_label">Siguiente</string>
+    <string name="workout_finish_title">¡Rutina completada!</string>
+    <string name="workout_finish_subtitle">Gran trabajo manteniendo tu constancia desde casa.</string>
+    <string name="action_back_home">Volver al inicio</string>
+    <string name="action_repeat_routine">Repetir rutina</string>
+    <string name="action_add_seconds">+15 s</string>
+    <string name="cd_play">Reanudar</string>
+    <string name="cd_pause">Pausar</string>
+    <string name="cd_skip_next">Siguiente ejercicio</string>
+    <string name="cd_skip_prev">Ejercicio anterior</string>
+    <string name="cd_close_workout">Salir de la rutina</string>
+
+    <string name="profile_title">Tu espacio de entreno</string>
+    <string name="profile_stats_sessions">Sesiones</string>
+    <string name="profile_stats_minutes">Minutos</string>
+    <string name="profile_stats_favorites">Favoritos</string>
+    <string name="profile_prefs_title">Preferencias de sugerencias</string>
+    <string name="profile_rest_title">Descanso entre ejercicios</string>
+    <string name="profile_haptics_title">Vibración al cambiar de fase</string>
+    <string name="profile_haptics_subtitle">Aviso táctil breve al iniciar o descansar</string>
+    <string name="profile_favorites_title">Tus ejercicios favoritos</string>
+    <string name="profile_favorites_empty">Marca ejercicios con el corazón para tenerlos siempre a mano aquí.</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Remix PulsoCasa",
+  "description": "App de ejercicios físicos en casa con sugerencias personalizadas, biblioteca guiada y temporizador inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
